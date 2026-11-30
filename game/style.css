@@ -1,0 +1,43 @@
+/* Emberwild page chrome: dark backdrop, the valley centred, nothing else. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #10160f;
+  color: #eee;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+}
+
+canvas#game {
+  display: block;
+  width: 960px;
+  max-width: 96vw;
+  height: auto;
+  border: 2px solid #2c3a26;
+  border-radius: 8px;
+  background: #1c2b18;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  image-rendering: pixelated;
+}
+
+.hint {
+  margin: 0;
+  font-size: 13px;
+  color: #b9c4ae;
+  letter-spacing: 0.02em;
+}
